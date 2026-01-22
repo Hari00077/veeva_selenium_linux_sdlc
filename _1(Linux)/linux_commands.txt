@@ -1,0 +1,49 @@
+1.Create a directory
+L3-31@DESKTOP-5SBPDSS MINGW64 ~
+$ pwd
+/c/Users/L3-31
+
+L3-31@DESKTOP-5SBPDSS MINGW64 ~
+$ cd desktop
+
+
+
+2.Navigate into it
+L3-31@DESKTOP-5SBPDSS MINGW64 ~/desktop
+$ mkdir linux_veeva
+
+L3-31@DESKTOP-5SBPDSS MINGW64 ~/desktop
+$ cd linux_veeva
+
+
+
+3.Create a file
+L3-31@DESKTOP-5SBPDSS MINGW64 ~/desktop/linux_veeva
+$ touch ex.txt
+
+
+
+4.Assign read and write permissions to the owner, and read-only permission to group and others (Symbolic & Numeric permissions)
+
+L3-31@DESKTOP-5SBPDSS MINGW64 ~/desktop/linux_veeva
+$ chmod u=rw,g=r,o=r ex.txt
+
+L3-31@DESKTOP-5SBPDSS MINGW64 ~/desktop/linux_veeva
+$ chmod 644 ex.txt
+
+
+
+5.Display the file content
+L3-31@DESKTOP-5SBPDSS MINGW64 ~/desktop/linux_veeva
+$ echo "Veeva Systems Inc. is a leader in cloud-based software for the global life sciences indus
+
+L3-31@DESKTOP-5SBPDSS MINGW64 ~/desktop/linux_veeva
+$ cat ex.txt
+Veeva Systems Inc. is a leader in cloud-based software for the global life sciences industry.
+
+
+
+6.Verify the file permissions
+L3-31@DESKTOP-5SBPDSS MINGW64 ~/desktop/linux_veeva
+$ ls -l ex.txt
+-rw-r--r-- 1 L3-31 197121 94 Jan 22 09:54 ex.txt

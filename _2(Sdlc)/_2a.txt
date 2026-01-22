@@ -1,0 +1,35 @@
+a) Explain the phases of SDLC
+
+The Software Development Life Cycle (SDLC) is a step-by-step process used to develop software in an organized and systematic way.
+It helps ensure that the final product is reliable, meets user requirements, and is delivered on time.
+
+There are 6 phases in SDLC.They are:
+1.REQUIREMENTS
+2.DESIGN
+3.IMPLEMENTATION(coding)
+4.TESTING
+5.DEPLOYMENT
+6.MAINTAINENCE
+
+1.REQUIREMENTS-:
+This is the first and most important phase. In this stage, developers and analysts talk to users and stakeholders to understand what the software is supposed to do.
+All functional and non-functional requirements are collected, analyzed, and documented clearly so there is no confusion later.
+
+2.DESIGN
+Once the requirements are clear, the system design phase begins.Here, developers decide how the software will be built.
+This includes deciding the system architecture, database design, user interface, and hardware or software requirements.The design acts as a blueprint for the development phase.
+
+3.IMPLEMENTATION(coding)
+In this phase, the actual coding of the software takes place.Developers write the program according to the design specifications using suitable programming languages and tools.
+Each module is developed separately and later integrated with others.
+
+4.TESTING
+After coding, the software is tested to find and fix errors or bugs.Different types of testing such as unit testing,integration testing,and system testing are performed to ensure the software workscorrectly and meets the specified requirements.
+
+5.DEPLOYMENT
+Once the software passes all testing stages, it is deployed for use.This means the software is released to the users or installed in the production environment.
+Sometimes deployment is done in phases to reduce risk.
+
+6.MAINTAINENCE
+Maintenance is the final and ongoing phase.After the software is in use, updates may be needed to fix issues,improve performance,or add new features.
+This phase ensures the software continues to work efficiently over time.
